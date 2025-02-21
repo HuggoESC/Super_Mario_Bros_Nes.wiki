@@ -3,7 +3,7 @@
 
 ![Super Mario Bros](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/Super_Mario_Bros._Logo.svg.png?raw=true)
 
---------------------------------![pepo](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/pepe-le-pew-rotate.gif?raw=true) ![mario run](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/mario-1-2-3-4.gif?raw=true) ![pepo](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/pepe-le-pew-rotate.gif?raw=true)-----------------------------
+----------------------![pepo](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/pepe-le-pew-rotate.gif?raw=true) ![mario run](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/mario-1-2-3-4.gif?raw=true) ![pepo](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/pepe-le-pew-rotate.gif?raw=true)-----------------------------
 
 --------
 
