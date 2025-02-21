@@ -1,4 +1,4 @@
-![Super Mario Bros]()
+![Super Mario Bros](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/Super_Mario_Bros._Logo.svg.png?raw=true)
 ![pepo]()
 # Super Mario Bros
 :video_game:This is a project by first-year video game students aimed at learning the fundamental basics of video game creation.
