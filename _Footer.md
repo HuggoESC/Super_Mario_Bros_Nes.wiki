@@ -91,7 +91,7 @@
 
 - #### [Audio]()
 
-- #### [Art]()
+- #### [Art](https://github.com/HuggoESC/SubCarpetas-/wiki/Art)
 
 
 # 📖 Documentation
