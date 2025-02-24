@@ -81,6 +81,19 @@
 
 - Potential expansions or improvements
 
+# :point_down: Sections Index
+
+- [General Analysis]()
+
+- [Design]()
+
+- [UI]()
+
+- [Audio]()
+
+- [Art]()
+
+
 # 📖 Documentation
 
 - Installation Guide: Instructions to compile and run the game
