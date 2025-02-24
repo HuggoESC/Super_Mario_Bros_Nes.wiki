@@ -10,6 +10,13 @@
 # ✨Super Mario Bros NES
 :video_game:This project is a recreation of the classic Super Mario Bros. from the NES console. The goal is to learn about game development by replicating the gameplay, graphics, and mechanics of the original game that was origanly lunched for Nintendo Entertaiment Sistem in 1985.
 
+# :sunglasses: Members
+
+- Alejandro 
+- Abel
+- Hugo 
+
+
 # 📅 Project Features
 - Game engine: Raylib
 
