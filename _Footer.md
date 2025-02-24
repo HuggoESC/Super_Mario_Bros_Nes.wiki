@@ -12,9 +12,9 @@
 
 # :sunglasses: Members
 
-- #### [Alejandro](https://github.com/Alejandrorg5)
-- #### [Abel](https://github.com/abelnunez5)
-- #### [Hugo](https://github.com/HuggoESC)
+- ### [Alejandro](https://github.com/Alejandrorg5)
+- ### [Abel](https://github.com/abelnunez5)
+- ### [Hugo](https://github.com/HuggoESC)
 
 
 # 📅 Project Features
@@ -83,15 +83,15 @@
 
 # :point_down: Sections Index
 
-- #### [General Analysis](https://github.com/HuggoESC/GENERAL-ANALYSIS/wiki/GENERAL-ANALYSIS)
+- ### [General Analysis](https://github.com/HuggoESC/GENERAL-ANALYSIS/wiki/GENERAL-ANALYSIS)
 
-- #### [Design](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
+- ####[Design](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
 
-- #### [UI](https://github.com/HuggoESC/UI/wiki)
+- ### [UI](https://github.com/HuggoESC/UI/wiki)
 
-- #### [Audio](https://github.com/HuggoESC/AUDIO/wiki/AUDIO)
+- ### [Audio](https://github.com/HuggoESC/AUDIO/wiki/AUDIO)
 
-- #### [Art](https://github.com/HuggoESC/SubCarpetas-/wiki/Art)
+- ### [Art](https://github.com/HuggoESC/SubCarpetas-/wiki/Art)
 
 
 # 📖 Documentation
