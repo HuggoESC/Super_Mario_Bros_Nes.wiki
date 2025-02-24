@@ -4,6 +4,6 @@
 
 - [DESIGN](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
 
-- [GENERAL ANALYSIS](https://github.com/HuggoESC/ARCADE/wiki/General-Analysis#general-analysis)
+- [GENERAL ANALYSIS](https://github.com/HuggoESC/GENERAL-ANALYSIS/wiki/GENERAL-ANALYSIS)
 
 - [ART](https://github.com/HuggoESC/SubCarpetas-/wiki/Art)
