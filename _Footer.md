@@ -12,9 +12,9 @@
 
 # :sunglasses: Members
 
-- [Alejandro](https://github.com/Alejandrorg5)
-- [Abel](https://github.com/abelnunez5)
-- [Hugo](https://github.com/HuggoESC)
+- #### [Alejandro](https://github.com/Alejandrorg5)
+- #### [Abel](https://github.com/abelnunez5)
+- #### [Hugo](https://github.com/HuggoESC)
 
 
 # 📅 Project Features
@@ -45,37 +45,37 @@
 
 # 📝 Development Plan
 
-1. Research
+### 1. Research
 
 - Analysis of game mechanics
 
 - Selection of tools and engines
 
-2. Prototyping
+### 2. Prototyping
 
 - Implementation of movement and collisions
 
 - Creation of basic physics
 
-3. Level Design
+### 3. Level Design
 
 - Recreation of the first world
 
 - Testing and difficulty adjustments
 
-4. Integration of Sound and Graphics
+### 4. Integration of Sound and Graphics
 
 - Implementation of sprites and animations
 
 - Addition of sound effects and music
 
-5. Optimization and Testing
+### 5. Optimization and Testing
 
 - Debugging
 
 - Gameplay testing and mechanics adjustment
 
-6. Release and Improvements
+### 6. Release and Improvements
 
 - Publishing the source code
 
@@ -83,15 +83,15 @@
 
 # :point_down: Sections Index
 
-- [General Analysis]()
+- #### [General Analysis]()
 
-- [Design]()
+- #### [Design]()
 
-- [UI]()
+- #### [UI]()
 
-- [Audio]()
+- #### [Audio]()
 
-- [Art]()
+- #### [Art]()
 
 
 # 📖 Documentation
