@@ -85,7 +85,7 @@
 
 - ### [General Analysis](https://github.com/HuggoESC/GENERAL-ANALYSIS/wiki/GENERAL-ANALYSIS)
 
-- ####[Design](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
+- ### [Design](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
 
 - ### [UI](https://github.com/HuggoESC/UI/wiki)
 
