@@ -2,7 +2,7 @@
 
 - [HOME](https://github.com/HuggoESC/ARCADE/wiki)
 
-- [DESIGN](https://github.com/HuggoESC/ARCADE/wiki/Design#design)
+- [DESIGN](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
 
 - [GENERAL ANALYSIS](https://github.com/HuggoESC/ARCADE/wiki/General-Analysis#general-analysis)
 
