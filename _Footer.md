@@ -45,7 +45,7 @@
 
 # 📝 Development Plan
 
-==1. Research==
+1. Research
 
 - Analysis of game mechanics
 
