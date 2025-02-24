@@ -7,3 +7,7 @@
 - [GENERAL ANALYSIS](https://github.com/HuggoESC/GENERAL-ANALYSIS/wiki/GENERAL-ANALYSIS)
 
 - [ART](https://github.com/HuggoESC/SubCarpetas-/wiki/Art)
+
+- [UI]()
+
+- [AUDIO]()
