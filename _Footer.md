@@ -12,9 +12,9 @@
 
 # :sunglasses: Members
 
-- Alejandro (https://github.com/Alejandrorg5)
-- Abel (https://github.com/abelnunez5)
-- Hugo (https://github.com/HuggoESC)
+- [Alejandro] (https://github.com/Alejandrorg5)
+- [Abel] (https://github.com/abelnunez5)
+- [Hugo] (https://github.com/HuggoESC)
 
 
 # 📅 Project Features
