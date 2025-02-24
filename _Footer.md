@@ -83,13 +83,13 @@
 
 # :point_down: Sections Index
 
-- #### [General Analysis]()
+- #### [General Analysis](https://github.com/HuggoESC/GENERAL-ANALYSIS/wiki/GENERAL-ANALYSIS)
 
-- #### [Design]()
+- #### [Design](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
 
-- #### [UI]()
+- #### [UI](https://github.com/HuggoESC/UI/wiki)
 
-- #### [Audio]()
+- #### [Audio](https://github.com/HuggoESC/AUDIO/wiki/AUDIO)
 
 - #### [Art](https://github.com/HuggoESC/SubCarpetas-/wiki/Art)
 
