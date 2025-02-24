@@ -1,4 +1,4 @@
-
+# Home
 --------
 
 ![Super Mario Bros](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/Super_Mario_Bros._Logo.svg.png?raw=true)
