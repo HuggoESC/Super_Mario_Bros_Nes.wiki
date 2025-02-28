@@ -1,6 +1,6 @@
 # Main Menu
 
-- [HOME](https://github.com/HuggoESC/ARCADE/wiki)
+- [HOME](https://github.com/HuggoESC/ARCADE/wiki#home)
 
 - [DESIGN](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
 
