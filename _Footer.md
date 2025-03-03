@@ -87,7 +87,7 @@
 
 - ### [Design](https://github.com/HuggoESC/DESIGN/wiki/DESIGN)
 
-- ### [UI](https://github.com/HuggoESC/UI/wiki)
+- ### [UI](https://github.com/HuggoESC/ui/wiki/UI)
 
 - ### [Audio](https://github.com/HuggoESC/AUDIO/wiki/AUDIO)
 
